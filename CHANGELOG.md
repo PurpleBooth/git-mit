@@ -2,6 +2,19 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v6.6.2](https://github.com/PurpleBooth/git-mit/compare/aaa6bc689638fc42fc7b61849fc305c0dc370c91..v6.6.2) - 2026-12-07
+#### Bug Fixes
+- (**deps**) update debian:bookworm-slim docker digest to 734a72b (#1724) - ([4877cc0](https://github.com/PurpleBooth/git-mit/commit/4877cc0133e67850acde00d38733f70f52f53f55)) - renovate[bot], renovate[bot]
+#### Refactoring
+- use map_or_default to satisfy clippy pedantic - ([aa3aa7f](https://github.com/PurpleBooth/git-mit/commit/aa3aa7f2ca58d2c4454cb7fbb15215a09ae8067d)) - billie.codes
+#### Miscellaneous Chores
+- (**deps**) upgrade all direct dependencies to latest - ([4758066](https://github.com/PurpleBooth/git-mit/commit/47580660cd46f9954041235585d38d76c80741c6)) - billie.codes
+- (**deps**) lock file maintenance (#1723) - ([186c874](https://github.com/PurpleBooth/git-mit/commit/186c874eab4e4facc12a30227ccdfcfbdb65aa14)) - renovate[bot], renovate[bot]
+- (**deps**) update dtolnay/rust-toolchain digest to 683b588 (#1717) - ([94740f4](https://github.com/PurpleBooth/git-mit/commit/94740f4dfefb79baa88a1ab824367a29c60103f8)) - renovate[bot], renovate[bot]
+- (**deps**) update rust crate tokio to v1.54.1 [security] (#1721) - ([aaa6bc6](https://github.com/PurpleBooth/git-mit/commit/aaa6bc689638fc42fc7b61849fc305c0dc370c91)) - renovate[bot], renovate[bot]
+
+- - -
+
 ## [v6.6.1](https://github.com/PurpleBooth/git-mit/compare/8df68bbaf494c272c0031f11487869ed80387ce1..v6.6.1) - 2026-10-21
 #### Bug Fixes
 - (**deps**) update debian:bookworm-slim docker digest - ([dded9e0](https://github.com/PurpleBooth/git-mit/commit/dded9e0cce44c9d6bdd258581a54e75b4a57bd2d)) - billie.codes
