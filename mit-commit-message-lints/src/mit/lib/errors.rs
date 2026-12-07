@@ -72,8 +72,7 @@ impl DeserializeAuthorsError {
     pub fn span_from_toml_err(err: &TomlDeserializeError, _input: &str) -> usize {
         err.span()
             .map(SourceSpan::from)
-            .map(|span| span.offset())
-            .unwrap_or_default()
+            .map_or_default(|span| span.offset())
     }
 
     pub fn span_from_yaml_err(err: &YamlDeserializeError, input: &str) -> usize {
