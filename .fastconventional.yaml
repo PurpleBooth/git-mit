@@ -4,7 +4,6 @@ scopes:
     [
         "deps",
         "deploy",
-        "Mergify",
         "Actions",
         "Homebrew",
         "FastConventional",
