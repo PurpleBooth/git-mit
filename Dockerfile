@@ -24,8 +24,9 @@ RUN apt-get update && \
 RUN --mount=type=cache,target=/app/target \
     --mount=type=cache,target=/usr/local/cargo/registry \
     cargo build --release && \
+    mkdir -p /out && \
     for bin in mit-commit-msg mit-pre-commit mit-prepare-commit-msg git-mit git-mit-config git-mit-relates-to git-mit-install; do \
-        help2man target/release/$bin > target/$bin.1; \
+        cp target/release/$bin /out/ && help2man /out/$bin > /out/$bin.1; \
     done
 
 FROM debian:bookworm-slim@sha256:734a72b3d6142a71993b4bc580ca01d8ca687f77a2c422d96a961d3376b179bc
@@ -41,8 +42,8 @@ RUN apt-get update && \
     man \
     && rm -rf /var/lib/apt/lists/*
 
-COPY --from=builder /app/target/release/* /usr/local/bin/
-COPY --from=builder /app/target/*.1 /usr/local/share/man/man1/
+COPY --from=builder /out/mit-commit-msg /out/mit-pre-commit /out/mit-prepare-commit-msg /out/git-mit /out/git-mit-config /out/git-mit-relates-to /out/git-mit-install /usr/local/bin/
+COPY --from=builder /out/*.1 /usr/local/share/man/man1/
 
 RUN mkdir -p /usr/share/bash-completion/completions && \
     for bin in mit-commit-msg mit-pre-commit mit-prepare-commit-msg git-mit git-mit-config git-mit-relates-to git-mit-install; do \
