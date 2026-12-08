@@ -6,6 +6,10 @@ on:
   workflow_dispatch:
   merge_group:
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   docker-build:
     uses: PurpleBooth/common-pipelines/.github/workflows/docker-build.yml@152a6e40d97db5f9f2a1913166cff9ad04924131 # main
@@ -62,16 +66,16 @@ jobs:
     if: needs.release.outputs.current_version != needs.release.outputs.previous_version
     needs:
       - release
+      - generate-github-release
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         name: Checkout the repository
         with:
           ref: v${{ needs.release.outputs.current_version }}
-      - uses: actions-rs/toolchain@16499b5e05bf2e26879000db0c1d13f7e13fa3af # v1.0.7
+      - uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # master
         with:
           toolchain: stable
-          profile: default
       - run: sudo apt-get install -y libxcb-shape0-dev libxcb-xfixes0-dev libxkbcommon-dev
       - name: Publish mit-hook-test-helper to Crates
         uses: nick-invision/retry@ad984534de44a9489a53aefd81eb77f87c70dc60 # v4.0.0
@@ -287,6 +291,7 @@ jobs:
     if: needs.release.outputs.current_version != needs.release.outputs.previous_version
     needs:
       - release
+      - generate-github-release
     uses: PurpleBooth/common-pipelines/.github/workflows/docker-push.yml@152a6e40d97db5f9f2a1913166cff9ad04924131 # main
     with:
       current_version: ${{ needs.release.outputs.current_version }}
@@ -295,6 +300,7 @@ jobs:
     if: needs.release.outputs.current_version != needs.release.outputs.previous_version
     needs:
       - release
+      - generate-github-release
     name: Generate Homebrew Formula
     runs-on: ubuntu-latest
     steps:
