@@ -1187,15 +1187,16 @@ dependencies = [
 
 [[package]]
 name = "mit-lint"
-version = "4.1.0"
+version = "4.2.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "729677b8c5bef5d50d0ee39ed350aea48d5391f99aa1f3ee6d492f6ddfbe4330"
+checksum = "abda77e4e62113befbcb953708726334d48c378638955d183c660b9ecdb6dc64"
 dependencies = [
  "futures",
  "miette",
  "mit-commit",
  "quickcheck",
  "regex",
+ "serde",
  "strum",
  "strum_macros",
  "thiserror",
