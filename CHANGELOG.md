@@ -2,6 +2,14 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v6.6.3](https://github.com/PurpleBooth/git-mit/compare/dbe674cad2eb70e3543a02430a7df7e2a637fb45..v6.6.3) - 2026-12-08
+#### Bug Fixes
+- (**ci**) serialize main releases and publish only after the assets exist - ([ee9596a](https://github.com/PurpleBooth/git-mit/commit/ee9596a3cc786d62baab62c922385a65808552b2)) - billie.codes
+- (**docker**) copy the binaries out of the build cache mount - ([57ffc71](https://github.com/PurpleBooth/git-mit/commit/57ffc718589aa8ac7e05f80bf6f2b1c7a38085a3)) - billie.codes
+- (**installer**) verify the checksum against the full asset name - ([dbe674c](https://github.com/PurpleBooth/git-mit/commit/dbe674cad2eb70e3543a02430a7df7e2a637fb45)) - billie.codes
+
+- - -
+
 ## [v6.6.2](https://github.com/PurpleBooth/git-mit/compare/aaa6bc689638fc42fc7b61849fc305c0dc370c91..v6.6.2) - 2026-12-07
 #### Bug Fixes
 - (**deps**) update debian:bookworm-slim docker digest to 734a72b (#1724) - ([4877cc0](https://github.com/PurpleBooth/git-mit/commit/4877cc0133e67850acde00d38733f70f52f53f55)) - renovate[bot], renovate[bot]
