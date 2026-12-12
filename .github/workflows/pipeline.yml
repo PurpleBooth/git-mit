@@ -269,7 +269,7 @@ jobs:
            md5sum "$file" > "$file.md5"
           fi
           done
-      - uses: cargo-bins/cargo-binstall@8a2045612414e945291083f820cd50b4d8fc2218 # main
+      - uses: cargo-bins/cargo-binstall@30d2e6c6f3a2ca8e71eb5ea071f14366230209d1 # main
         name: Install cargo binstall
       - shell: bash
         run: cargo binstall --no-confirm --locked cocogitto
