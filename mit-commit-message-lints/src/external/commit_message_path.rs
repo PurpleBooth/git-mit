@@ -95,9 +95,22 @@ mod tests {
     fn errors_when_not_in_git_repo_and_not_provided() {
         let temp = TempDir::new().unwrap();
         let result = resolve_commit_message_path(None, temp.path());
-        assert!(
-            result.is_err(),
-            "Expected an error when not in a git repo and no path is provided"
-        );
+
+        // Whether a repo is reachable depends on what sits above the temp
+        // dir: TMPDIR is frequently inside a repository (home-dir dotfiles
+        // repos are common), in which case discovery legitimately succeeds.
+        let repo_above = Repository::discover(temp.path().parent().unwrap()).is_ok();
+        if repo_above {
+            let path = result.expect("expected the COMMIT_EDITMSG fallback");
+            assert!(
+                path.ends_with("COMMIT_EDITMSG"),
+                "fallback must point at COMMIT_EDITMSG, got {path:?}"
+            );
+        } else {
+            assert!(
+                result.is_err(),
+                "Expected an error when not in a git repo and no path is provided"
+            );
+        }
     }
 }
