@@ -28,9 +28,6 @@ features = ["fancy"]
 version = "6"
 path = "../mit-commit-message-lints"
 
-[dependencies.openssl]
-version = "0.10"
-optional = true
 
 [dependencies.time]
 version = "0.3"
@@ -40,7 +37,6 @@ features = ["local-offset"]
 
 [features]
 default = []
-vendored-openssl = ["openssl/vendored"]
 
 [[bin]]
 path = "src/main.rs"

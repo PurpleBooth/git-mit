@@ -16,13 +16,9 @@ workspace = true
 git2 = { version = "0.21", features = ["unstable-sha256"] }
 tempfile = "3"
 
-[dependencies.openssl]
-version = "0.10"
-optional = true
 
 [features]
 default = []
-vendored-openssl = ["openssl/vendored"]
 
 [lib]
 path = "src/lib.rs"

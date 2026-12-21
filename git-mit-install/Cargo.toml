@@ -31,16 +31,12 @@ features = ["fancy"]
 version = "6"
 path = "../mit-commit-message-lints"
 
-[dependencies.openssl]
-version = "0.10"
-optional = true
 
 [dev-dependencies]
 tempfile = "=3.27.0"
 
 [features]
 default = []
-vendored-openssl = ["openssl/vendored"]
 
 [[bin]]
 path = "src/main.rs"

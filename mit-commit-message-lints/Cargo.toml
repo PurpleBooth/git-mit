@@ -34,9 +34,6 @@ features = ["derive", "cargo", "wrap_help", "env", "unicode"]
 version = "7"
 features = ["fancy"]
 
-[dependencies.openssl]
-version = "0.10"
-optional = true
 
 [dependencies.serde]
 version = "1"
@@ -48,7 +45,6 @@ tempfile = "=3.27.0"
 
 [features]
 default = []
-vendored-openssl = ["openssl/vendored"]
 
 [[bench]]
 path = "benches/trailers.rs"
