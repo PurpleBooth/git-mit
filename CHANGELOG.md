@@ -2,6 +2,14 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v6.7.2](https://github.com/PurpleBooth/git-mit/compare/8b2c5cdd9f633e18ca88a0474505726cc1120ed1..v6.7.2) - 2026-12-21
+#### Bug Fixes
+- (**deps**) update git2 to 0.22 without the removed unstable-sha256 feature - ([8b2c5cd](https://github.com/PurpleBooth/git-mit/commit/8b2c5cdd9f633e18ca88a0474505726cc1120ed1)) - billie.codes
+#### Refactoring
+- sweep up the leftovers the openssl removal orphaned - ([0e6b092](https://github.com/PurpleBooth/git-mit/commit/0e6b092b6d1032c0ea1a7620cee82679b8aec336)) - billie.codes
+
+- - -
+
 ## [v6.7.1](https://github.com/PurpleBooth/git-mit/compare/1dfd326274b4aac69703a22bda96f1540cd0d1ac..v6.7.1) - 2026-12-21
 #### Bug Fixes
 - drop the dead vendored-openssl machinery - ([bb22075](https://github.com/PurpleBooth/git-mit/commit/bb220750e8a3671d73be5ac021d2ed1919d842cd)) - billie.codes
