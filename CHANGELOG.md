@@ -2,6 +2,28 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v6.7.0](https://github.com/PurpleBooth/git-mit/compare/c4522087d333b3d6f8417a9ef9eedc1dd0bdd952..v6.7.0) - 2026-12-21
+#### Features
+- support SHA-256 repositories - ([a0e6e8c](https://github.com/PurpleBooth/git-mit/commit/a0e6e8ccf73d8baf45059e32c8daf6b610a5b169)) - billie.codes
+#### Bug Fixes
+- (**deps**) update rust docker tag to v1.100.1 (#1719) - ([402d2c5](https://github.com/PurpleBooth/git-mit/commit/402d2c5aba51e35b7cc23b94ae37c45ca1f418e4)) - renovate[bot], renovate[bot]
+- (**deps**) update debian:bookworm-slim docker digest to 8fc2319 (#1735) - ([6fea818](https://github.com/PurpleBooth/git-mit/commit/6fea818aa0e1f5388b90c6ec8a07b50e1ee454c1)) - renovate[bot], renovate[bot]
+- (**deps**) update docker/dockerfile docker tag to v1.29 (#1718) - ([a04772e](https://github.com/PurpleBooth/git-mit/commit/a04772eb9833ac1909f7f94c4db6dc2a8df84c2a)) - renovate[bot], renovate[bot]
+#### Tests
+- make the commit-message path fallback test hermetic - ([384243d](https://github.com/PurpleBooth/git-mit/commit/384243de4e1fa9abba3251097b38891e03470d4a)) - billie.codes
+#### Continuous Integration
+- remove the dead Mergify configuration - ([c452208](https://github.com/PurpleBooth/git-mit/commit/c4522087d333b3d6f8417a9ef9eedc1dd0bdd952)) - billie.codes
+#### Miscellaneous Chores
+- (**deps**) update purplebooth/common-pipelines digest to a2912bb (#1739) - ([4f8d7f8](https://github.com/PurpleBooth/git-mit/commit/4f8d7f81e005c597a06ee1529603da3ba964d5c9)) - billie.codes
+- (**deps**) update cargo-bins/cargo-binstall digest to 7f2f8c7 (#1722) - ([88067d5](https://github.com/PurpleBooth/git-mit/commit/88067d56f2fbd07eb141b10fa144aa82a4ae36de)) - billie.codes
+- (**deps**) update taiki-e/install-action digest to 93205b4 (#1720) - ([bdfd8a0](https://github.com/PurpleBooth/git-mit/commit/bdfd8a0b24e198445bbfe40c422c5b2aff47b725)) - billie.codes
+- (**deps**) update rust crate mit-lint to v4.2.5 (#1737) - ([ad9a7ac](https://github.com/PurpleBooth/git-mit/commit/ad9a7ac0bad741da4a777c3de1ccc7235ed03f1b)) - renovate[bot], renovate[bot]
+- (**deps**) update rust crate mit-commit to v3.4.7 - ([544e22f](https://github.com/PurpleBooth/git-mit/commit/544e22fcf7cb7a740e0296149918a92554a00591)) - renovate[bot]
+- (**deps**) update rust crate indoc to v2.0.9 - ([fb370ec](https://github.com/PurpleBooth/git-mit/commit/fb370ec2602605114dc1921178c0d61e70479902)) - renovate[bot]
+- (**deps**) update dtolnay/rust-toolchain digest to d915a31 (#1729) - ([57e0d1c](https://github.com/PurpleBooth/git-mit/commit/57e0d1c364d65aab4d1e99a8936b17f0ce1ba49d)) - renovate[bot], renovate[bot]
+
+- - -
+
 ## [v6.6.3](https://github.com/PurpleBooth/git-mit/compare/dbe674cad2eb70e3543a02430a7df7e2a637fb45..v6.6.3) - 2026-12-08
 #### Bug Fixes
 - (**ci**) serialize main releases and publish only after the assets exist - ([ee9596a](https://github.com/PurpleBooth/git-mit/commit/ee9596a3cc786d62baab62c922385a65808552b2)) - billie.codes
