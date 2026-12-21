@@ -17,9 +17,6 @@ git2 = { version = "0.22" }
 tempfile = "3"
 
 
-[features]
-default = []
-
 [lib]
 path = "src/lib.rs"
 name = "mit_hook_test_helper"

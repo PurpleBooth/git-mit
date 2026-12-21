@@ -43,9 +43,6 @@ criterion = "=0.8.2"
 indoc = "2"
 tempfile = "=3.27.0"
 
-[features]
-default = []
-
 [[bench]]
 path = "benches/trailers.rs"
 name = "trailers"

@@ -35,9 +35,6 @@ path = "../mit-commit-message-lints"
 [dev-dependencies]
 tempfile = "=3.27.0"
 
-[features]
-default = []
-
 [[bin]]
 path = "src/main.rs"
 name = "git-mit-install"

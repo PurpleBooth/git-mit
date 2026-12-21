@@ -38,9 +38,6 @@ features = ["full"]
 
 [dev-dependencies]
 
-[features]
-default = []
-
 [[bin]]
 path = "src/main.rs"
 name = "mit-commit-msg"

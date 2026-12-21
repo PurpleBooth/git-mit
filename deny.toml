@@ -1,13 +1,11 @@
-# Checks the dependency tree for security advisories, unwanted duplicate or
-# banned crates, suspicious crate sources, and licenses.
+# Dependency auditing for the workspace: advisories, bans, sources and
+# licenses. CI reads this same file via cargo-deny-action (which needs the
+# pinned common-pipelines digest to be v0.17.0 or newer), so local
+# `cargo deny check` and CI stay in step automatically.
 #
-# This file covers the workspace only: CI (PurpleBooth/common-pipelines
-# rust-check.yml) runs the same config via cargo-deny-action, so keep the two
-# in sync.
-#
-# Generated with cargo deny check; the license list is the union of the
-# permissive licenses the tree actually uses. git-mit's own crates are
-# CC0-1.0.
+# The license allow list covers the permissive licenses the tree uses plus
+# expected future additions (CDLA-Permissive-2.0, MPL-2.0) to keep CI green
+# through routine dependency churn. git-mit's own crates are CC0-1.0.
 
 [advisories]
 version = 2

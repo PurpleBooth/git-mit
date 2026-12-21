@@ -32,9 +32,6 @@ path = "../mit-commit-message-lints"
 
 [dev-dependencies]
 
-[features]
-default = []
-
 [[bin]]
 path = "src/main.rs"
 name = "git-mit-relates-to"

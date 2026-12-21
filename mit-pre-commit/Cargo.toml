@@ -35,9 +35,6 @@ features = ["local-offset"]
 
 [dev-dependencies]
 
-[features]
-default = []
-
 [[bin]]
 path = "src/main.rs"
 name = "mit-pre-commit"
