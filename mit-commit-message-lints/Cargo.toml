@@ -14,9 +14,8 @@ workspace = true
 
 [dependencies]
 comfy-table = "8"
-git2 = { version = "0.21", features = ["unstable-sha256"] }
+git2 = { version = "0.22" }
 glob = "0.3"
-indoc = "2"
 mit-commit = "3"
 mit-lint = "4"
 rand = "0.10"
@@ -41,6 +40,7 @@ features = ["derive"]
 
 [dev-dependencies]
 criterion = "=0.8.2"
+indoc = "2"
 tempfile = "=3.27.0"
 
 [features]
