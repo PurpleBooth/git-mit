@@ -1107,11 +1107,10 @@ dependencies = [
 
 [[package]]
 name = "mit-commit"
-version = "3.4.7"
+version = "3.4.8"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "498c2da522583ac84c5115f514312cef5b959d58cc292ea258602b9f533803a7"
+checksum = "312bcbd8216ce3e1a40b9dcbd5ca348420957690467a9e3968f0dd0c52c4c4e1"
 dependencies = [
- "indoc",
  "miette",
  "regex",
  "thiserror",
