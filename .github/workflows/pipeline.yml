@@ -12,15 +12,15 @@ concurrency:
 
 jobs:
   docker-build:
-    uses: PurpleBooth/common-pipelines/.github/workflows/docker-build.yml@152a6e40d97db5f9f2a1913166cff9ad04924131 # main
+    uses: PurpleBooth/common-pipelines/.github/workflows/docker-build.yml@a2912bb458ce5c8746cf148969d8ae4c512c6862 # main
 
   rust-check:
-    uses: PurpleBooth/common-pipelines/.github/workflows/rust-check.yml@152a6e40d97db5f9f2a1913166cff9ad04924131 # main
+    uses: PurpleBooth/common-pipelines/.github/workflows/rust-check.yml@a2912bb458ce5c8746cf148969d8ae4c512c6862 # main
     with:
       ubuntu_before_script: sudo apt-get install -y libxcb-shape0-dev libxcb-xfixes0-dev libxkbcommon-dev
 
   specdown:
-    uses: PurpleBooth/common-pipelines/.github/workflows/specdown-check.yml@152a6e40d97db5f9f2a1913166cff9ad04924131 # main
+    uses: PurpleBooth/common-pipelines/.github/workflows/specdown-check.yml@a2912bb458ce5c8746cf148969d8ae4c512c6862 # main
     with:
       ubuntu_before_script: sudo apt-get install -y libxcb-shape0-dev libxcb-xfixes0-dev libxkbcommon-dev && npm install -g lefthook
       mac_before_script: brew install lefthook
@@ -292,7 +292,7 @@ jobs:
     needs:
       - release
       - generate-github-release
-    uses: PurpleBooth/common-pipelines/.github/workflows/docker-push.yml@152a6e40d97db5f9f2a1913166cff9ad04924131 # main
+    uses: PurpleBooth/common-pipelines/.github/workflows/docker-push.yml@a2912bb458ce5c8746cf148969d8ae4c512c6862 # main
     with:
       current_version: ${{ needs.release.outputs.current_version }}
 
