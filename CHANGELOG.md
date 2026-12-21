@@ -2,6 +2,17 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v6.7.1](https://github.com/PurpleBooth/git-mit/compare/1dfd326274b4aac69703a22bda96f1540cd0d1ac..v6.7.1) - 2026-12-21
+#### Bug Fixes
+- drop the dead vendored-openssl machinery - ([bb22075](https://github.com/PurpleBooth/git-mit/commit/bb220750e8a3671d73be5ac021d2ed1919d842cd)) - billie.codes
+#### Miscellaneous Chores
+- (**deps**) lock file maintenance (#1728) - ([f3f5c43](https://github.com/PurpleBooth/git-mit/commit/f3f5c43f23806aeed38f9dcd6dba30e5de40bea1)) - renovate[bot], renovate[bot]
+- (**deps**) update rust crate rand to v0.10.5 (#1744) - ([8989831](https://github.com/PurpleBooth/git-mit/commit/898983104d441c41c9771858d9297d7ffdf5f9b9)) - renovate[bot], renovate[bot]
+- (**deps**) update rust crate mit-commit to v3.4.8 (#1746) - ([21c9a40](https://github.com/PurpleBooth/git-mit/commit/21c9a4093de307eb976a988a7ec390eddd50133d)) - renovate[bot], renovate[bot]
+- (**deps**) update purplebooth/common-pipelines digest to 99b22ec - ([1dfd326](https://github.com/PurpleBooth/git-mit/commit/1dfd326274b4aac69703a22bda96f1540cd0d1ac)) - billie.codes
+
+- - -
+
 ## [v6.7.0](https://github.com/PurpleBooth/git-mit/compare/c4522087d333b3d6f8417a9ef9eedc1dd0bdd952..v6.7.0) - 2026-12-21
 #### Features
 - support SHA-256 repositories - ([a0e6e8c](https://github.com/PurpleBooth/git-mit/commit/a0e6e8ccf73d8baf45059e32c8daf6b610a5b169)) - billie.codes

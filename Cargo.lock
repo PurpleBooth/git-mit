@@ -678,7 +678,7 @@ checksum = "2b83c778dfa203a4d6e56e6669997027f9ff599f84068cb77b1384f4f2a6628b"
 
 [[package]]
 name = "git-mit"
-version = "6.7.0"
+version = "6.7.1"
 dependencies = [
  "clap",
  "clap_complete",
@@ -691,7 +691,7 @@ dependencies = [
 
 [[package]]
 name = "git-mit-config"
-version = "6.7.0"
+version = "6.7.1"
 dependencies = [
  "clap",
  "clap_complete",
@@ -704,7 +704,7 @@ dependencies = [
 
 [[package]]
 name = "git-mit-install"
-version = "6.7.0"
+version = "6.7.1"
 dependencies = [
  "clap",
  "clap_complete",
@@ -719,7 +719,7 @@ dependencies = [
 
 [[package]]
 name = "git-mit-relates-to"
-version = "6.7.0"
+version = "6.7.1"
 dependencies = [
  "clap",
  "clap_complete",
@@ -1091,7 +1091,7 @@ dependencies = [
 
 [[package]]
 name = "mit-commit-message-lints"
-version = "6.7.0"
+version = "6.7.1"
 dependencies = [
  "clap",
  "comfy-table",
@@ -1114,7 +1114,7 @@ dependencies = [
 
 [[package]]
 name = "mit-commit-msg"
-version = "6.7.0"
+version = "6.7.1"
 dependencies = [
  "arboard",
  "clap",
@@ -1129,7 +1129,7 @@ dependencies = [
 
 [[package]]
 name = "mit-hook-test-helper"
-version = "6.7.0"
+version = "6.7.1"
 dependencies = [
  "git2",
  "tempfile",
@@ -1153,7 +1153,7 @@ dependencies = [
 
 [[package]]
 name = "mit-pre-commit"
-version = "6.7.0"
+version = "6.7.1"
 dependencies = [
  "clap",
  "clap_complete",
@@ -1165,7 +1165,7 @@ dependencies = [
 
 [[package]]
 name = "mit-prepare-commit-msg"
-version = "6.7.0"
+version = "6.7.1"
 dependencies = [
  "clap",
  "clap_complete",
