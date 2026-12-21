@@ -13,7 +13,7 @@ repository = "https://github.com/PurpleBooth/git-mit"
 workspace = true
 
 [dependencies]
-git2 = "0.21"
+git2 = { version = "0.21", features = ["unstable-sha256"] }
 tempfile = "3"
 
 [dependencies.openssl]

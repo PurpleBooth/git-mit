@@ -14,7 +14,7 @@ workspace = true
 
 [dependencies]
 clap_complete = "4"
-git2 = "0.21"
+git2 = { version = "0.21", features = ["unstable-sha256"] }
 thiserror = "2"
 
 [dependencies.clap]

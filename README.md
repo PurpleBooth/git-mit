@@ -287,6 +287,7 @@ Each binary also has a command to generate completion.
 - [Configuring lints](./docs/lints/configuring.md)
 - [Lint list](./docs/lints/index.md)
 - [Lefthook integration](./docs/lefthook.md)
+- [SHA-256 repositories](./docs/sha256.md)
 - [Troubleshooting](./docs/troubleshooting/index.md)
 
 ### Usage
