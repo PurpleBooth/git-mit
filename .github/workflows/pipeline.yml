@@ -40,7 +40,7 @@ jobs:
       - uses: actions/checkout@f548e57e544e1ff5a4c46bf1e1b8685f8e4a348a # main
         with:
           fetch-depth: 0
-      - uses: taiki-e/install-action@93205b4b3c73bc6c56c63071688b8cf76f75c073 # cargo-binstall
+      - uses: taiki-e/install-action@52a37e1044a814bb745fa3f9abf22fc63ab33ccd # cargo-binstall
       - name: Get tags
         run: git fetch --tags origin
       - shell: bash
@@ -189,7 +189,7 @@ jobs:
             ~/.cargo/git
             ~/.cargo/bin
             target
-      - uses: taiki-e/install-action@93205b4b3c73bc6c56c63071688b8cf76f75c073 # cargo-binstall
+      - uses: taiki-e/install-action@52a37e1044a814bb745fa3f9abf22fc63ab33ccd # cargo-binstall
       - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # master
         with:
           toolchain: stable
